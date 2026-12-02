@@ -6,6 +6,10 @@
 // --- DATOS DEL CATÁLOGO COMPLETO (no se borra nada) ---
 // Lo que se muestra se define en js/super-ofertas.js
 const allProducts = [
+    {"id":49,"code":"049","name":"Homenaje Eterno","price":100000,"image":"../assets/49-600.webp","description":"Rosas rojas, lirio blanco y flores blancas entre abundante follaje, presentados en atril de madera con cinta de dedicatoria.","categories":["funebres","rosas"]},
+    {"id":50,"code":"050","name":"Corazón de Paz","price":94000,"image":"../assets/50-600.webp","description":"Corazón de flores blancas acompañado de rosas, lirios y margaritas, enmarcado en follaje y presentado en atril con cinta de dedicatoria.","categories":["funebres","rosas"]},
+    {"id":51,"code":"051","name":"Luz Serena","price":69000,"image":"../assets/51-600.webp","description":"Arreglo de rosas y crisantemos blancos con gypsophila y follaje verde, presentado con envoltura blanca, lazo y cinta de dedicatoria.","categories":["funebres","rosas"]},
+    {"id":52,"code":"052","name":"Corazón Celestial","price":106000,"image":"../assets/52-600.webp","description":"Corazón floral azul con lirios y margaritas blancas, detalles de gypsophila y follaje verde, sobre atril de madera con cinta de dedicatoria.","categories":["funebres"]},
     {"id":32,"code":"032","name":"Sinfonía Rubí","price":70000,"image":"../assets/32-600.webp","description":"Lirios fucsias y rosas rosadas entre delicadas flores blancas, con envoltura burdeos y lazo de encaje.","categories":["ramos","rosas"]},
     {"id":33,"code":"033","name":"Encanto Oriental","price":48000,"image":"../assets/33-600.webp","description":"Lirios de tonos frambuesa y bordes blancos con follaje fresco, papel rosa suave y cintas fucsias.","categories":["ramos"]},
     {"id":34,"code":"034","name":"Caricia Rosa","price":19000,"image":"../assets/34-600.webp","description":"Gerberas rosadas acompañadas de gypsophila, en papel pastel con bordes dorados y lazo satinado.","categories":["ramos","gerberas"]},
