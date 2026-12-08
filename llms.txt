@@ -43,7 +43,7 @@
 - Florería mayorista para eventos y empresas
 
 ## Catálogo
-- 31 arreglos con precio publicado en CLP (códigos 001 a 031), de $18.750 a $225.000
+- 31 arreglos con precio publicado en CLP (códigos 001 a 031), de $20.625 a $247.500
 - Ramos de graduación: códigos 029 a 031
 - Línea fúnebre: códigos 018 a 023
 - 57 peluches con precio (códigos P01 a P59), de $8.000 a $70.000
